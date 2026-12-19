@@ -1,0 +1,33 @@
+[Icon Theme]
+Name=Manzolo
+Comment=Consistent hand-drawn outline icons for small GTK desktop applications
+Inherits=Adwaita,hicolor
+Directories=scalable/actions,scalable/places,scalable/mimetypes,scalable/status
+
+[scalable/actions]
+Size=24
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Actions
+
+[scalable/places]
+Size=24
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Places
+
+[scalable/mimetypes]
+Size=24
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=MimeTypes
+
+[scalable/status]
+Size=24
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Status
